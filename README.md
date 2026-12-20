@@ -1,21 +1,29 @@
-# Experience the Future of Marketing Mix Modeling with AutoMMM
+# AutoMMM (Experimental)
 
-## _by [1749.io](https://1749.io)_
+## _by [1749 Ltd.](https://1749.io/)_
+
+> **Looking for production Bayesian MMM or AI agents for marketing measurement?**
+> AutoMMM was an early experimental Ridge + LLM feature-selection library. Our active Bayesian Marketing Mix Modeling platform and open-source AI agent tooling live at:
+> - **[Simba](https://getsimba.ai/)**: Bayesian MMM platform built on PyMC-Marketing (28-day trial & documentation at [docs.simba-mmm.com](https://docs.simba-mmm.com/))
+> - **[Simba MCP](https://github.com/1749-io/simba-mcp)**: MIT-licensed Model Context Protocol server for Claude, ChatGPT, Cursor, and Codex (`uvx simba-mcp --demo`, [PyPI](https://pypi.org/project/simba-mcp/))
+> - **[1749 Ltd.](https://1749.io/)**: Company hub, custom Bayesian modelling, geo-lift experimentation platforms, and grounded AI agents
 
 ---
 
-### 🛠️ **Partner Tools**
-- [SIMBA](https://getsimba.ai/)
-- [SIMBA Docs](https://github.com/1749-io/simba-mmm)   
+### Active Tools & Ecosystem
+- [1749 Ltd.](https://1749.io/)
+- [Simba](https://getsimba.ai/)
+- [Simba Documentation](https://docs.simba-mmm.com/)
+- [Simba MCP Server (GitHub)](https://github.com/1749-io/simba-mcp)
 - [PyMC-Marketing Documentation](https://www.pymc-marketing.io/en/stable/)
 - [PyMC-Marketing on GitHub](https://github.com/pymc-labs/pymc-marketing)
 
 ---
 
-### 📚 **Marketing Analytics Resources**
-- [Bayesian Marketing Mix Modeling](https://1749.io/learn/f/a-comprehensive-guide-to-bayesian-marketing-mix-modeling)
-- [Time-Varying Modeling](https://1749.io/learn/f/marketing-mix-modeling-in-a-modern-era-time-varying-parameters)
-- [Long-Term ROAS](https://1749.io/learn/f/measuring-marketing-effectiveness-over-the-long-term)
+### Updated Marketing Science Guides
+- [Bayesian Marketing Mix Modeling Explained](https://getsimba.ai/blog/bayesian-mmm-explained/)
+- [Time-Varying Parameters in Bayesian MMM](https://getsimba.ai/blog/time-varying-parameters-bayesian-mmm/)
+- [Long-Term Brand Measurement with Bayesian VARX](https://getsimba.ai/blog/long-term-marketing-effects-pymc-marketing/)
 
 ---
 
